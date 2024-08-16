@@ -1,0 +1,25 @@
+elec_meters:
+  655384:
+    data_location: meter655384/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655393:
+    data_location: meter655393/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655395:
+    data_location: meter655395/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1070304:
+    data_location: meter1070304/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1074252:
+    data_location: meter1074252/hadli_eData.h5
+    device_model: VoltageMonitor
+    submeter_of: 0
+geo_location:
+  country: Nigeria
+instance: 62897
+location: 62897

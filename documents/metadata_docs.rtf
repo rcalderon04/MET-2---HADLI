@@ -1,0 +1,273 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}}
+{\colortbl ;\red0\green0\blue255;}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\sa200\sl276\slmult1\f0\fs22\lang9 Dataset metadata\par
+This page describes the metadata schema for describing a dataset.\par
+\par
+There are two file formats for the metadata: YAML and HDF5. YAML metadata files should be in a metadata folder. Each section of this doc starts by describing where the relevant metadata is stored in both file formats.\par
+\par
+Dataset\par
+This object describes aspects about the entire dataset. For example, the name of the dataset, the authors, the geographical location of the entire dataset etc.\par
+\par
+Location in YAML: dataset.yaml\par
+Location in HDF5: store.root._v_attrs.metadata\par
+Metadata attributes (some of these attributes are adapted from the Dublin Core Metadata Initiative (DCMI)):\par
+\par
+name:\tab\par
+(string) (required) Short name for the dataset. e.g. \lquote REDD\rquote  or \lquote UK-DALE\rquote . Equivalent DCMI element is \lquote title\rquote . If this dataset is the output of a disaggregation algorithm then name will be set to a short name for the algorithm; e.g. \lquote CO\rquote  or \lquote FHMM\rquote .\par
+\par
+long_name:\tab\par
+(string) Full name of the dataset, eg. \lquote Reference Energy Disaggregation Data Set\rquote .\par
+\par
+creators:\tab\par
+(list of strings) in the format \lquote <Lastname>, <Firstname>\rquote . DCMI element.\par
+\par
+timezone:\tab\par
+(string) Please use the standard TZ name from the IANA (aka Olson) Time Zone Database e.g. \lquote America/New_York\rquote  or \lquote Europe/London\rquote .\par
+\par
+date:\tab\par
+(string) ISO 8601 format. e.g. \lquote 2014-06-23\rquote  Identical to the \lquote date\rquote  DCMI element.\par
+\par
+contact:\tab\par
+(string) Email address\par
+\par
+institution:\tab\par
+(string)\par
+\par
+description:\tab\par
+(string) DCMI element. Human-readable, brief description. e.g. describe sample rate, geo location etc.\par
+\par
+number_of_buildings:\par
+ \tab\par
+(int)\par
+\par
+identifier:\tab\par
+(string): A digital object identifier (DOI) or URI for the dataset. DCMI element.\par
+\par
+subject:\tab\par
+(string): For example, is this dataset about domestic or commercial buildings? Does it include disaggregated appliance-by-appliance data or just whole-building data? DCMI element. Human-readable free text.\par
+\par
+geospatial_coverage:\par
+ \tab\par
+(string): Spatial coverage. e.g. \lquote Southern England\rquote . Related to the \lquote coverage\rquote  DCMI element. Human-readable free text.\par
+\par
+timeframe:\tab\par
+(TimeFrame, see below) Start and end dates for the entire dataset.\par
+\par
+funding:\tab\par
+(list of strings) A list of all the sources of funding used to produce this dataset.\par
+\par
+publisher:\tab\par
+(string) The entity responsible for making the resource available. Examples of a Publisher include a person, an organization, or a service. DCMI element.\par
+\par
+geo_location:\tab\par
+(dict)\par
+\par
+locality:\tab (string) village, town, city or state\par
+country:\tab (string) Please use a standard two-letter country code defined by ISO 3166-1 alpha-2. e.g. \lquote GB\rquote  or \lquote US\rquote .\par
+latitude:\tab (number)\par
+longitude:\tab (number)\par
+rights_list:\tab\par
+(list of dicts) License(s) under which this dataset is\par
+released. Related to the \lquote rights\rquote  DCMI element. Each element has these attributes:\par
+\par
+uri:\tab (string) License URI\par
+name:\tab (string) License name\par
+description_of_subjects:\par
+ \tab\par
+(string) A brief description of how subjects were recruited. Are they all PhD students, for example? Were they incentivised to reduce their energy consumption? How were they chosen?\par
+\par
+related_documents:\par
+ \tab\par
+(list of strings) References about this dataset (e.g. references to academic papers or web pages). Also briefly describe the contents of each reference (e.g. does it contain a description of the metering setup? Or an analysis of the data?) Related to the \lquote relation\rquote  DCMI element.\par
+\par
+schema:\tab\par
+(string) The URL of the NILM_metadata version (tag) against which this metadata is validated. e.g. {{\field{\*\fldinst{HYPERLINK https://github.com/nilmtk/nilm_metadata/tree/v0.2 }}{\fldrslt{https://github.com/nilmtk/nilm_metadata/tree/v0.2\ul0\cf0}}}}\f0\fs22\par
+\par
+\par
+MeterDevice\par
+Metadata describing every model of meter used in the dataset. (Please note that ElecMeter is used for representing individual instances of meters in a building whilst MeterDevice is used to represent information common to all instances of a specific make and model of meter). Think of this section as a catalogue of meter models used in the dataset.\par
+\par
+Location in YAML: meter_devices.yaml\par
+Location in HDF5: store.root._v_attrs.metadata in meter_devices\par
+One big dict. Keys are device model names (e.g. \lquote EnviR\rquote ). The purpose is to record information about specific models of meter. Values are dicts with these keys:\par
+\par
+model:\tab\par
+(string) (required) The model name for this meter device.\par
+\par
+model_url:\tab\par
+(string) The URL with more information about this meter model.\par
+\par
+manufacturer:\tab\par
+(string)\par
+\par
+manufacturer_url:\par
+ \tab\par
+(string)\par
+\par
+sample_period:\tab\par
+(number) (required) The meter\rquote s nominal sample period (i.e. the length of time between consecutive samples) in seconds.\par
+\par
+max_sample_period:\par
+ \tab\par
+(number) (required) The maximum permissible length of time between consecutive samples. We assume the meter is switched off during any gap longer than max_sample_period. In other words, we define a \lquote gap\rquote  to be any two samples which are more than max_sample_period apart.\par
+\par
+measurements:\tab\par
+(list) (required) The order is the order of the columns in the data table.\par
+\par
+physical_quantity:\par
+ \tab (string) (required) One of \{\lquote power\rquote , \lquote energy\rquote , \lquote cumulative energy\rquote , \lquote voltage\rquote , \lquote current\rquote , \lquote frequency\rquote , \lquote power factor\rquote , \lquote state\rquote , \lquote phase angle\rquote , \lquote total harmonic distortion\rquote , \lquote temperature\rquote\}. \lquote state\rquote  columns store an integer state ID where 0 is off and >0 refers to defined states. (TODO: store mapping of state ID per appliance to state name). Units: phase angle: degrees; power: watts; energy: kWh; voltage: volts; current: amps; temperature: degrees Celsius.\par
+type:\tab (string) (required for \lquote power\rquote  and \lquote energy\rquote ) Alternative Current (AC) Type. One of \{\lquote reactive\rquote , \lquote active\rquote , \lquote apparent\rquote\}.\par
+upper_limit:\tab (number)\par
+lower_limit:\tab (number)\par
+description:\tab\par
+(string)\par
+\par
+pre_pay:\tab\par
+(boolean) Is this a pre-pay meter?\par
+\par
+wireless:\tab\par
+(boolean)\par
+\par
+wireless_configuration:\par
+ \tab\par
+(dict) All strings are human-readable free text:\par
+\par
+base:\tab (string) Description of the base station used. Manufacturer, model, version etc.\par
+protocol:\tab (string) e.g. \lquote zibgee\rquote , \lquote WiFi\rquote , \lquote custom\rquote . If custom then add a link to documentation if available.\par
+carrier_frequency:\par
+ \tab (number) MHz\par
+data_logger:\tab\par
+(string) Description of the data logger used\par
+\par
+\par
+Building\par
+Location in YAML: building<I>.yaml\par
+Location in HDF5: store.root.building<I>._v_attrs.metadata\par
+instance:\tab\par
+(int) (required) The building instance in this dataset, starting from 1\par
+\par
+original_name:\tab\par
+(string) Original name of building from old (pre-NILM Metadata) metadata.\par
+\par
+elec_meters:\tab\par
+(dict of dicts) (required) Each key is an integer (>= 1) representing the meter instance in this building. Each value is an ElecMeter. See section below on ElecMeter.\par
+\par
+appliances:\tab\par
+(list of dicts) (required) See section below on Appliance.\par
+\par
+water_meters:\tab\par
+(dict of dicts) Same structure as elec_meters.\par
+\par
+gas_meters:\tab\par
+(dict of dicts) Same structure as elec_meters.\par
+\par
+description:\tab\par
+(string)\par
+\par
+rooms:\tab\par
+(list of dicts):\par
+\par
+name:\tab (string) (required) one of \{\lquote lounge\rquote , \lquote kitchen\rquote , \lquote bedroom\rquote , \lquote utility\rquote , \lquote garage\rquote , \lquote basement\rquote , \lquote bathroom\rquote , \lquote study\rquote , \lquote nursery\rquote , \lquote hall\rquote , \lquote dining room\rquote , \lquote outdoors\rquote\}\par
+instance:\tab (int) (optional. Starts from 1. If absent then assume to be 1.)\par
+description:\tab (string)\par
+floor:\tab (int) Ground floor is floor 0.\par
+n_occupants:\tab\par
+(int) Mode number of occupants.\par
+\par
+description_of_occupants:\par
+ \tab\par
+(string) free-text describing the occupants. Number of children, teenagers, adults, pensioners? Demographics? Were all occupants away from the house during all week days?\par
+\par
+timeframe:\tab\par
+(TimeFrame, see below)\par
+\par
+periods_unoccupied:\par
+ \tab\par
+(list of TimeFrame objects, see below) Periods when this building was empty for more than a day (e.g. holidays)\par
+\par
+construction_year:\par
+ \tab\par
+(int) Four-digit calendar year of construction.\par
+\par
+energy_improvements:\par
+ \tab\par
+(list of strings) Any post-construction modifications? Some combination of \{\lquote photovoltaics\rquote , \lquote solar thermal\rquote , \lquote cavity wall insulation\rquote , \lquote loft insulation\rquote , \lquote solid wall insulation\rquote , \lquote double glazing\rquote , \lquote secondary glazing\rquote , \lquote triple glazing\rquote\}\par
+\par
+heating:\tab\par
+(ordered list of strings, with the most dominant fuel first) Some combination of \{\lquote natural gas\rquote , \lquote electricity\rquote , \lquote coal\rquote , \lquote wood\rquote , \lquote biomass\rquote , \lquote oil\rquote , \lquote LPG\rquote\}\par
+\par
+communal_boiler:\par
+ \tab\par
+boolean (set to true if heating is provided by a shared boiler for the flats)\par
+\par
+ownership:\tab\par
+(string) one of \{\lquote rented\rquote , \lquote bought\rquote\}\par
+\par
+building_type:\tab\par
+(string) one of \{\lquote bungalow\rquote , \lquote cottage\rquote , \lquote detached\rquote , \lquote end of terrace\rquote , \lquote flat\rquote , \lquote semi-detached\rquote , \lquote mid-terrace\rquote , \lquote student halls\rquote , \lquote factory\rquote , \lquote office\rquote , \lquote university\rquote\}\par
+\par
+Building metadata which is inherited from Dataset but can be overridden by Building:\par
+\par
+geo_location\par
+timezone\par
+timeframe\par
+\par
+ElecMeter\par
+ElecMeters are the values of the elec_meters dict of each building (see the section on Building metadata above).\par
+\par
+device_model:\tab (string) (required) model which keys into meter_devices\par
+submeter_of:\tab (int) (required) the meter instance of the upstream meter. Or set to 0 to mean \ldblquote one of the site_meters\rdblquote . In practice, 0 will be interpreted to mean \ldblquote downstream of a \lquote MeterGroup\rquote  representing all the site meters summed together\rdblquote .\par
+submeter_of_is_uncertain:\par
+ \tab (boolean) Set to true if the value for submeter_of is uncertain.\par
+upstream_meter_in_building:\par
+ \tab (int) If the upstream meter is in a different building then specify that building instance here. If left blank then we assume the upstream meter is in the same building as this meter.\par
+site_meter:\tab (boolean): required and set to True if this is a site meter (i.e. furthest upstream meter) otherwise not required. If there are multiple mains phases (e.g. 3-phase mains) or multiple mains \lquote splits\rquote  (e.g. in North America where there are two 120 volt splits) then set site_meter=true in every site meter. All non-site-meters directly downstream of the site meters should set submeter_of=0. Optionally also use phase to describe which phase this meter measures. What happens if there are multiple site meters in parallel (i.e. there are redundant meters)? For example, perhaps there is a site meter installed by the utility company which provides infrequent readings; and there is also a fancy digital site meter which measures at the same point in the wiring tree and so, in a sense, the utility meter can be considered \lquote redundant\rquote  but is included in the dataset for comparison). In this situation, set site_meter=true in every site meter. Then set disabled=true in all but the \lquote favoured\rquote  site meter (which would usually be the site meter which provides the \lquote best\rquote  readings). It is important to set disabled=true so NILMTK does not sum together parallel site meters. The disabled site meters should also set submeter_of to the ID of the enabled site meter. All non-site-meters directly downstream of site meters should set submeter_of=0.\par
+utility_meter:\tab (boolean) required and set to True if this is meter was installed by the utility company. Otherwise not required.\par
+timeframe:\tab (TimeFrame object)\par
+name:\tab (string) (optional) e.g. \lquote first floor total\rquote .\par
+phase:\tab (int or string) (optional) Used in multiple-phase setups.\par
+room:\tab\par
+(string) <room name>[,<instance>]. e.g. \lquote kitchen\rquote  or \lquote bedroom,2\rquote . If no instance is specified (e.g. \lquote room: kitchen\rquote  then it is assumed to be \lquote kitchen,1\rquote  (i.e. kitchen instance 1). If the building metadata specifies set of rooms then the room specified here will key into the building\rquote s rooms (but not all datasets enumerate every room for each building).\par
+\par
+floor:\tab\par
+(int) Not necessary if room is specified. Ground floor is 0.\par
+\par
+data_location:\tab\par
+(string) (required) Path relative to root directory of dataset. e.g. house1/channel_2.dat. Reference tables and columns within a Hierarchical file e.g. data.h5?table=/building1/elec/meter1 or, if this metadata is stored in the same HDF file as the sensor data itself then just use the key e.g. /building1/elec/meter1.\par
+\par
+disabled:\tab\par
+(bool): Set to true if NILMTK should ignore this channel. This is useful if, for example, this channel is a redundant site_meter.\par
+\par
+preprocessing_applied:\par
+ \tab\par
+(dict): Each key is optional and is only present if that preprocessing function has been run.\par
+\par
+clip:\tab\par
+(dict)\par
+\par
+lower_limit:\tab\par
+upper_limit:\tab\par
+statistics:\tab\par
+(list of dicts): Each dict describes statistics for one set of timeframes. Each dict has:\par
+\par
+timeframes:\tab\par
+(list of TimeFrame objects) (required) The timeframes over which these statistics were calculated. If the stat(s) refer to the entire timeseries then enter the start and end of the timeseries as the only TimeFrame.\par
+\par
+good_sections:\tab\par
+(list of TimeFrame objects)\par
+\par
+contiguous_sections:\par
+ \tab\par
+(list of TimeFrame objects)\par
+\par
+total_energy:\tab\par
+(dict) kWh\par
+\par
+active:\tab (number)\par
+reactive:\tab (number)\par
+apparent:\tab (number)\par
+Note that some of these statistics are cached by NILMTK at building<I>/elec/cache/meter<K>/<statistic_name>. For more details, see the docstring of nilmtk.ElecMeter._get_stat_from_cache_or_compute().\par
+\par
+}
+ 

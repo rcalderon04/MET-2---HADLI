@@ -1,0 +1,65 @@
+elec_meters:
+  1069671:
+    data_location: meter1069671/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1069685:
+    data_location: meter1069685/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1069690:
+    data_location: meter1069690/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1070829:
+    data_location: meter1070829/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1070831:
+    data_location: meter1070831/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1070852:
+    data_location: meter1070852/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1070857:
+    data_location: meter1070857/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1073798:
+    data_location: meter1073798/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1073809:
+    data_location: meter1073809/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1073810:
+    data_location: meter1073810/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1073813:
+    data_location: meter1073813/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1073815:
+    data_location: meter1073815/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1073819:
+    data_location: meter1073819/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1073821:
+    data_location: meter1073821/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1074257:
+    data_location: meter1074257/hadli_eData.h5
+    device_model: VoltageMonitor
+    submeter_of: 0
+geo_location:
+  country: Kenya
+instance: 64439
+location: 64439

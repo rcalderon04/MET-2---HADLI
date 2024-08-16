@@ -1,0 +1,41 @@
+elec_meters:
+  654782:
+    data_location: meter654782/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655336:
+    data_location: meter655336/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656648:
+    data_location: meter656648/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659724:
+    data_location: meter659724/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659823:
+    data_location: meter659823/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659829:
+    data_location: meter659829/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659836:
+    data_location: meter659836/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  662916:
+    data_location: meter662916/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666183:
+    data_location: meter666183/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+geo_location:
+  country: Malawi
+instance: 62886
+location: 62886

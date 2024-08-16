@@ -1,0 +1,73 @@
+elec_meters:
+  655426:
+    data_location: meter655426/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655427:
+    data_location: meter655427/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655429:
+    data_location: meter655429/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655431:
+    data_location: meter655431/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655432:
+    data_location: meter655432/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  657269:
+    data_location: meter657269/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  657277:
+    data_location: meter657277/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  657326:
+    data_location: meter657326/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  657327:
+    data_location: meter657327/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659701:
+    data_location: meter659701/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659705:
+    data_location: meter659705/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659725:
+    data_location: meter659725/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659738:
+    data_location: meter659738/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659748:
+    data_location: meter659748/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659749:
+    data_location: meter659749/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659753:
+    data_location: meter659753/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1074733:
+    data_location: meter1074733/hadli_eData.h5
+    device_model: VoltageMonitor
+    submeter_of: 0
+geo_location:
+  country: Tanzania
+instance: 62904
+location: 62904

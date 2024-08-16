@@ -1,0 +1,77 @@
+elec_meters:
+  654776:
+    data_location: meter654776/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  654777:
+    data_location: meter654777/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  654788:
+    data_location: meter654788/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  654793:
+    data_location: meter654793/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655340:
+    data_location: meter655340/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656655:
+    data_location: meter656655/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656656:
+    data_location: meter656656/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656658:
+    data_location: meter656658/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659830:
+    data_location: meter659830/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659832:
+    data_location: meter659832/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659838:
+    data_location: meter659838/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659840:
+    data_location: meter659840/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666197:
+    data_location: meter666197/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666199:
+    data_location: meter666199/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666231:
+    data_location: meter666231/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666237:
+    data_location: meter666237/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666239:
+    data_location: meter666239/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666240:
+    data_location: meter666240/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+geo_location:
+  country: Malawi
+instance: 62884
+location: 62884

@@ -1,0 +1,25 @@
+elec_meters:
+  655338:
+    data_location: meter655338/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655344:
+    data_location: meter655344/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666224:
+    data_location: meter666224/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666227:
+    data_location: meter666227/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666233:
+    data_location: meter666233/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+geo_location:
+  country: Kenya
+instance: 62067
+location: 62067

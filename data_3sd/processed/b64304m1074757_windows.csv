@@ -1,0 +1,2 @@
+,start_time,stop_time,count,duration_min,quality,mean,std,min,25%,50%,75%,max,building,meter,key
+0,2024-05-22 13:16:44+00:00,2024-05-31 21:21:17+00:00,122.0,13444.55,good,235.1901639344262,5.262190252536973,224.7,231.6,235.55,238.975,249.7,64304,1074757,/building64304/elec/meter1074757

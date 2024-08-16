@@ -1,0 +1,53 @@
+elec_meters:
+  853998:
+    data_location: meter853998/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  853999:
+    data_location: meter853999/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854003:
+    data_location: meter854003/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854005:
+    data_location: meter854005/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854006:
+    data_location: meter854006/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854007:
+    data_location: meter854007/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854008:
+    data_location: meter854008/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854010:
+    data_location: meter854010/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854012:
+    data_location: meter854012/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854013:
+    data_location: meter854013/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854018:
+    data_location: meter854018/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1074730:
+    data_location: meter1074730/hadli_eData.h5
+    device_model: VoltageMonitor
+    submeter_of: 0
+geo_location:
+  country: Nigeria
+instance: 62895
+location: 62895

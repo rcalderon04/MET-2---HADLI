@@ -1,0 +1,24 @@
+
+
+VoltageMonitor:
+  model: unknown
+  manufacturer: Hadli
+  manufacturer_url: unknown
+  description: Branch circuit voltage monitor
+  sample_period: 3600
+  max_sample_period: 3600
+  measurements:
+    - {description: vRMS, upper_limit: 400, lower_limit: 0, physical_quantity: voltage, type: active}
+
+
+CurrentMonitor:
+  model: unknown
+  manufacturer: Hadli
+  manufacturer_url: unknown
+  description: Equipment current monitor
+  sample_period: 1800
+  max_sample_period: 1800
+  measurements:
+    - {description: iRMS_avg, upper_limit: 20, lower_limit: 0, physical_quantity: current, type: active}
+    - {description: iRMS_max, upper_limit: 20, lower_limit: 0, physical_quantity: current, type: max}
+    - {description: iRMS_min, upper_limit: 20, lower_limit: 0, physical_quantity: current, type: min}

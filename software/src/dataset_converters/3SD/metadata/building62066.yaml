@@ -1,0 +1,81 @@
+elec_meters:
+  654789:
+    data_location: meter654789/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655320:
+    data_location: meter655320/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655324:
+    data_location: meter655324/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655325:
+    data_location: meter655325/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655328:
+    data_location: meter655328/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655330:
+    data_location: meter655330/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655339:
+    data_location: meter655339/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655342:
+    data_location: meter655342/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655349:
+    data_location: meter655349/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655378:
+    data_location: meter655378/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656644:
+    data_location: meter656644/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656650:
+    data_location: meter656650/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656652:
+    data_location: meter656652/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656660:
+    data_location: meter656660/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656663:
+    data_location: meter656663/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659720:
+    data_location: meter659720/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666190:
+    data_location: meter666190/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666235:
+    data_location: meter666235/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1091392:
+    data_location: meter1091392/hadli_eData.h5
+    device_model: VoltageMonitor
+    submeter_of: 0
+geo_location:
+  country: Kenya
+instance: 62066
+location: 62066

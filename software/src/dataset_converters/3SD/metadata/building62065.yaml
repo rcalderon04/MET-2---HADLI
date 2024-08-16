@@ -1,0 +1,45 @@
+elec_meters:
+  654780:
+    data_location: meter654780/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  654790:
+    data_location: meter654790/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655351:
+    data_location: meter655351/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655394:
+    data_location: meter655394/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656645:
+    data_location: meter656645/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656657:
+    data_location: meter656657/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  656659:
+    data_location: meter656659/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666195:
+    data_location: meter666195/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666223:
+    data_location: meter666223/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  666242:
+    data_location: meter666242/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+geo_location:
+  country: Kenya
+instance: 62065
+location: 62065

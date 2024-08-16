@@ -1,0 +1,77 @@
+elec_meters:
+  654786:
+    data_location: meter654786/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  654791:
+    data_location: meter654791/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  654809:
+    data_location: meter654809/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655321:
+    data_location: meter655321/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655332:
+    data_location: meter655332/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655376:
+    data_location: meter655376/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655397:
+    data_location: meter655397/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  655403:
+    data_location: meter655403/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659704:
+    data_location: meter659704/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  659715:
+    data_location: meter659715/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  853978:
+    data_location: meter853978/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  853979:
+    data_location: meter853979/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  853981:
+    data_location: meter853981/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  853982:
+    data_location: meter853982/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  853983:
+    data_location: meter853983/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854001:
+    data_location: meter854001/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  854014:
+    data_location: meter854014/hadli_eData.h5
+    device_model: CurrentMonitor
+    submeter_of: 0
+  1074797:
+    data_location: meter1074797/hadli_eData.h5
+    device_model: VoltageMonitor
+    submeter_of: 0
+geo_location:
+  country: Nigeria
+instance: 62893
+location: 62893
